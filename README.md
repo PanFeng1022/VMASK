@@ -16,7 +16,7 @@ and execution scripts.
 
 ## Environment
 
-Use the Python version specified in `pyproject.toml`.
+Use the Python version specified in `pyproject.toml` to install this release.
 
 ```bash
 python -m venv .venv
