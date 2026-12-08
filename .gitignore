@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+.venv/
+venv/
+data/
+results/
+*.pt
+*.pth
+*.ckpt
+*.log
+*.tmp
+*.partial.json
+*.progress.json
+.DS_Store
+Thumbs.db
