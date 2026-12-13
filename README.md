@@ -26,6 +26,11 @@ python -m pip install -r requirements-torch.txt
 python -m pip install -r requirements.txt
 python -m pip install -e .
 ```
+## Datasets
+
+The experiments use two publicly available datasets, MNIST and CIFAR-10.
+The implementation supports downloading and loading both datasets
+through torchvision.
 
 ## Verification
 
